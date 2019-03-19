@@ -25,3 +25,5 @@
 - libbsd (SLE 12)
 - hiredis (CentOS 6/7, RHEL 6/7, SLE 12)
 - imagej (CentOS 6/7, RHEL 6/7, SLE 12)
+- ITK Insight Toolkit
+- MonetDB
