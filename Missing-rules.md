@@ -10,3 +10,4 @@
 - OpenMPI (CentOS 6/7)
 - BWidget (RHEL 6/7)
 - libjq
+- FFmpeg
