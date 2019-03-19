@@ -6,3 +6,4 @@
 - `tktable` (CentOS 6/7, RHEL 6/7, SLE 12)
 - `Poppler (cpp)` (CentOS 6/7, RHEL 6/7)
 - `libmysqlclient` (CentOS 6/7, RHEL 6/7)
+- `MySQL` (CentOS 6/7, RHEL 6/7)
