@@ -11,6 +11,7 @@
 - BWidget (RHEL 6/7)
 - libjq
 - FFmpeg
+- libav
 - MongoDB (SLE 12)
 - QGIS (openSUSE 42, SLE 12)
 - Rust/Cargo (CentOS 6/7, RHEL 6/7, SLE 12)
