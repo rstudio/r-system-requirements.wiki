@@ -9,3 +9,4 @@
 - MySQL (CentOS 6/7, RHEL 6/7)
 - OpenMPI (CentOS 6/7)
 - BWidget (RHEL 6/7)
+- libjq
