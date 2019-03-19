@@ -36,3 +36,4 @@
 - libsecret (CentOS 6/7, RHEL 6/7)
 - PROJ.4 (SLE 12)
 - libarchive (RHEL 6/7)
+- Berkeley DB (CentOS 6/7, RHEL 6/7)
