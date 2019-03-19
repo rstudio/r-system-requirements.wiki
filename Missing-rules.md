@@ -11,3 +11,4 @@
 - BWidget (RHEL 6/7)
 - libjq
 - FFmpeg
+- MongoDB (SLE 12)
