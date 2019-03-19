@@ -33,3 +33,4 @@
 - SAGA GIS (CentOS 6/7, RHEL 6/7, openSUSE 42, SLE 12)
 - [SAINT](http://saint-apms.sourceforge.net/Main.html) (CentOS 6/7, RHEL 6/7, openSUSE 42, SLE 12)
 - libsecret (CentOS 6/7, RHEL 6/7)
+- PROJ.4 (SLE 12)
