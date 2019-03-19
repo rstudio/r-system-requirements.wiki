@@ -16,3 +16,4 @@
 - Rust/Cargo (CentOS 6/7, RHEL 6/7, SLE 12)
 - bowtie2 (CentOS 6/7, RHEL 6/7, openSUSE 42, SLE 12)
 - COIN-OR CLP (CentOS 6/7, RHEL 6/7, openSUSE 42, SLE 12)
+- ExifTool (SLE 12)
