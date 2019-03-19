@@ -38,3 +38,5 @@
 - libarchive (RHEL 6/7)
 - Berkeley DB (CentOS 6/7, RHEL 6/7)
 - libsndfile (RHEL 6/7)
+- pandoc (SLE 12)
+- pandoc-citeproc (CentOS 6/7, RHEL 6/7, openSUSE 42, SLE 12)
