@@ -24,3 +24,4 @@
 - CUDA (Debian 8/9, CentOS 6/7, RHEL 6/7, openSUSE 42, SLE 12)
 - libbsd (SLE 12)
 - hiredis (CentOS 6/7, RHEL 6/7, SLE 12)
+- imagej (CentOS 6/7, RHEL 6/7, SLE 12)
