@@ -27,3 +27,4 @@
 - imagej (CentOS 6/7, RHEL 6/7, SLE 12)
 - ITK Insight Toolkit
 - MonetDB
+- PARI/GP (CentOS 6/7, RHEL 6/7, SLE 12)
