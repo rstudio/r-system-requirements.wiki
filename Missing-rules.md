@@ -8,3 +8,4 @@
 - libmysqlclient (Debian 8/9, CentOS 6/7, RHEL 6/7)
 - MySQL (CentOS 6/7, RHEL 6/7)
 - OpenMPI (CentOS 6/7)
+- BWidget (RHEL 6/7)
