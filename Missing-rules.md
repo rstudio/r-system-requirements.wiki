@@ -21,4 +21,4 @@
 - GPGME (RHEL 6/7)
 - LibBi
 - libsodium (Ubuntu 14/16/18)
-- CUDA (CentOS 6/7, RHEL 6/7, openSUSE 42, SLE 12)
+- CUDA (Debian 8/9, CentOS 6/7, RHEL 6/7, openSUSE 42, SLE 12)
