@@ -19,3 +19,4 @@
 - ExifTool (SLE 12)
 - GGobi (CentOS 6/7, RHEL 6/7, openSUSE 42, SLE 12)
 - GPGME (RHEL 6/7)
+- LibBi
