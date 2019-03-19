@@ -12,3 +12,4 @@
 - libjq
 - FFmpeg
 - MongoDB (SLE 12)
+- QGIS (openSUSE 42, SLE 12)
