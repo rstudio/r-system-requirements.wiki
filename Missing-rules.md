@@ -1,5 +1,6 @@
 # Missing rules
 
+- GDAL (SLE 12)
 - GEOS (SLE 12)
 - JAGS (openSUSE 42, CentOS 6/7)
 - UDUNITS-2 (openSUSE 42)
