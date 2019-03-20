@@ -41,3 +41,4 @@
 - pandoc (SLE 12)
 - pandoc-citeproc (CentOS 6/7, RHEL 6/7, openSUSE 42, SLE 12)
 - SWFTools (CentOS 6/7, RHEL 6/7, SLE 12)
+- OpenCL (SLE 12)
