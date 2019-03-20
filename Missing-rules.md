@@ -3,6 +3,7 @@
 - GDAL (SLE 12)
 - GEOS (SLE 12)
 - JAGS (openSUSE 42, CentOS 6/7)
+- V8 (SLE 12)
 - UDUNITS-2 (openSUSE 42)
 - tktable (CentOS 6/7, RHEL 6/7, SLE 12)
 - Poppler cpp (CentOS 6/7, RHEL 6/7)
