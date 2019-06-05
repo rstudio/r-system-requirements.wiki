@@ -43,3 +43,4 @@
 - tktable (CentOS 6/7, RHEL 6/7, SLE 12/15)
 - UDUNITS-2 (openSUSE 42/15, SLE 12/15)
 - V8 (openSUSE 15, SLE 12/15)
+- jqr (CentOS7)
