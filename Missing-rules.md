@@ -38,6 +38,7 @@
 - QGIS (openSUSE 42/15, SLE 12/15)
 - Redland (SLE 15)
 - Rust/Cargo (CentOS 6, RHEL 6, SLE 12/15)
+- RPostgreSQL (CentOS 7)
 - SAGA GIS (CentOS 6/7, RHEL 6/7, openSUSE 42/15, SLE 12/15)
 - [SAINT](http://saint-apms.sourceforge.net/Main.html) (CentOS 6/7, RHEL 6/7, openSUSE 42/15, SLE 12/15)
 - SASL (SLE 12/15)
