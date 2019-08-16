@@ -15,7 +15,7 @@
 - imagej (CentOS 6/7, RHEL 6/7, SLE 12/15)
 - ITK Insight Toolkit
 - JAGS (openSUSE 42/15, SLE 12/15, CentOS 6/7)
-- jqr (CentOS7)
+- jqr (CentOS 7)
 - libav
 - LibBi
 - libbsd (SLE 12/15)
@@ -36,9 +36,11 @@
 - PROJ.4 (SLE 12/15)
 - protobuf-compiler (RHEL 7)
 - QGIS (openSUSE 42/15, SLE 12/15)
+- qpdf (CentOS 7)
 - Redland (SLE 15)
 - Rust/Cargo (CentOS 6, RHEL 6, SLE 12/15)
 - RPostgreSQL (CentOS 7)
+- rrd (CentOS 7)
 - SAGA GIS (CentOS 6/7, RHEL 6/7, openSUSE 42/15, SLE 12/15)
 - [SAINT](http://saint-apms.sourceforge.net/Main.html) (CentOS 6/7, RHEL 6/7, openSUSE 42/15, SLE 12/15)
 - SASL (SLE 12/15)
