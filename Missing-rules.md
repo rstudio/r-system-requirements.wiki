@@ -7,7 +7,7 @@
 - dcraw (SLE 15)
 - ExifTool (SLE 12/15)
 - FFmpeg
-- GDAL (SLE 12/15)
+- GDAL >= 1.11.4 (SLE 15, CentOS/RHEL 6), see https://github.com/rstudio/r-system-requirements/pull/27
 - GEOS (SLE 12/15)
 - GGobi (CentOS 7, RHEL 7, openSUSE 42/15, SLE 12/15)
 - hdf5 (SLE 15)
@@ -33,7 +33,7 @@
 - pandoc-citeproc (CentOS 6, RHEL 6, openSUSE 42/15, SLE 12/15)
 - PARI/GP (CentOS 7, RHEL 7, SLE 12/15)
 - Poppler cpp (CentOS 6/7, RHEL 6/7)
-- PROJ.4 (SLE 12/15)
+- PROJ (SLE 15)
 - protobuf-compiler (RHEL 7)
 - QGIS (openSUSE 42/15, SLE 12/15)
 - qpdf (CentOS 7)
