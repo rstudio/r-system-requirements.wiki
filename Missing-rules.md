@@ -1,13 +1,13 @@
 # Missing rules
 
 - bowtie2 (CentOS 6/7, RHEL 6/7, openSUSE 42/15, SLE 12)
-- BWidget (RHEL 6/7, SLE 15)
+- BWidget (RHEL 6/7, SLE 15, CentOS/RHEL 8)
 - COIN-OR CLP (CentOS 6/7, RHEL 6/7, openSUSE 42/15, SLE 12/15)
 - CUDA (Debian 8/9, CentOS 6/7, RHEL 6/7, openSUSE 42/15, SLE 12/15)
 - dcraw (SLE 15)
 - ExifTool (SLE 12/15)
 - FFmpeg
-- GDAL >= 1.11.4 (SLE 15, CentOS/RHEL 6), see https://github.com/rstudio/r-system-requirements/pull/27
+- GDAL >= 1.11.4 (SLE 15, CentOS/RHEL 6, CentOS/RHEL 8), see https://github.com/rstudio/r-system-requirements/pull/27
 - GEOS (SLE 12/15)
 - GGobi (CentOS 7, RHEL 7, openSUSE 42/15, SLE 12/15)
 - hdf5 (SLE 15)
@@ -16,6 +16,7 @@
 - ITK Insight Toolkit
 - JAGS (openSUSE 42/15, SLE 12/15, CentOS 6/7)
 - jqr (CentOS 7)
+- Leptonica (RHEL 8)
 - libav
 - LibBi
 - libbsd (SLE 12/15)
@@ -24,18 +25,19 @@
 - librrd 
 - libsecret (CentOS 6, RHEL 6)
 - libsodium (Ubuntu 14, SLE 12/15)
+- libssh2-devel (CentOS/RHEL 8)
 - MonetDB
-- MongoDB (openSUSE 15, SLE 12/15)
+- MongoDB (openSUSE 15, SLE 12/15, CentOS/RHEL 8)
 - netcdf4 (SLE 15)
-- OpenCL (SLE 12/15)
+- OpenCL (SLE 12/15, RHEL 8)
 - OpenMPI (CentOS 6/7)
-- pandoc (SLE 12/15)
-- pandoc-citeproc (CentOS 6, RHEL 6, openSUSE 42/15, SLE 12/15)
+- pandoc (SLE 12/15, RHEL 8)
+- pandoc-citeproc (CentOS/RHEL 6, CentOS/RHEL 8, openSUSE 42/15, SLE 12/15)
 - PARI/GP (CentOS 7, RHEL 7, SLE 12/15)
 - Poppler cpp (CentOS 6/7, RHEL 6/7)
 - PROJ (SLE 15)
-- protobuf-compiler (RHEL 7)
-- QGIS (openSUSE 42/15, SLE 12/15)
+- protobuf-compiler (RHEL 7, RHEL 8)
+- QGIS (openSUSE 42/15, SLE 12/15, CentOS/RHEL 8)
 - qpdf (CentOS 7)
 - Redland (SLE 15)
 - Rust/Cargo (CentOS 6, RHEL 6, SLE 12/15)
@@ -47,4 +49,4 @@
 - SWFTools (CentOS 6/7, RHEL 6/7, openSUSE 15, SLE 12/15)
 - tktable (CentOS 6/7, RHEL 6/7, SLE 12/15)
 - UDUNITS-2 (openSUSE 42/15, SLE 12/15)
-- V8 (openSUSE 15, SLE 12/15)
+- V8 (openSUSE 15, SLE 12/15, CentOS/RHEL 8)
